@@ -7,7 +7,10 @@ namespace Fb2.Document.Models;
 
 public class TextLink : TextContainerBase
 {
-    private static readonly ImmutableHashSet<string> allowedAttributes = [AttributeNames.XHref, AttributeNames.Type];
+    private static readonly ImmutableHashSet<string> allowedAttributes = [
+        AttributeNames.XHref,
+        AttributeNames.Type
+    ];
 
     public override string Name => ElementNames.TextLink;
 

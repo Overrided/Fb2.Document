@@ -19,8 +19,9 @@ public class EmptyLine : Fb2Element
         bool loadUnsafe = true,
         bool loadNamespaceMetadata = true)
     {
-        base.Load(element, parentNode, preserveWhitespace, loadUnsafe, loadNamespaceMetadata);
-        content = Environment.NewLine; // double-check, just in case
+        // preserveWhitespace is always true for EmptyLine to avoid extra regex run in base class, content is always set to `Environment.NewLine` anyways.
+        base.Load(element, parentNode, true, loadUnsafe, loadNamespaceMetadata);
+        content = Environment.NewLine;
     }
 
     public sealed override Fb2Element AddContent(string newContent, string? separator = null) => this;

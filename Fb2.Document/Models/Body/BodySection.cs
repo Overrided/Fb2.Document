@@ -6,7 +6,10 @@ namespace Fb2.Document.Models;
 
 public class BodySection : Fb2Container
 {
-    private static readonly ImmutableHashSet<string> allowedAttributes = [AttributeNames.Id, AttributeNames.Language];
+    private static readonly ImmutableHashSet<string> allowedAttributes = [
+        AttributeNames.Id,
+        AttributeNames.Language
+    ];
 
     private static readonly ImmutableHashSet<string> allowedElements = [
         ElementNames.Title,

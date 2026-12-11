@@ -56,31 +56,31 @@ You can download and use Fb2Document package in your app via
 
 Starting with version `2.4.0` project will target singular `latest LTS` (Long Term Support) version of `.Net`.
 
-Version `2.5.1` brings in performance improvements and is the last version to support any version of `.Net` lower than `10.0`.
-
-Versions `1.3.1`, `2.3.1`, `2.4.1`, `2.5.0` would be obsoleted and unlisted from NuGet once `.Net 12` package (`LTS`) is released.
+Version `2.5.1` is the last version of library to be back-ported - only to `.Net 8.0`. 
+Going forward, `Fb2.Document` will continue to target only `latest LTS` version of `.Net` **without back-porting**.
 
 Table below describes `.net` targets per package version:
 
 | Package version | .Net version(s) target             |
 |-----------------|------------------------------------|
-| 1.3.1, 1.3.2    | netstandard2.0                     |
-| 2.3.1, 2.3.2    | netcoreapp3.1;net5.0;net6.0;net7.0 |
-| 2.4.1, 2.4.2    | net8.0                             |
-| 2.5.0, 2.5.1    | net10.0                            |
+| 1.3.1           | netstandard2.0                     |
+| 2.3.1           | netcoreapp3.1;net5.0;net6.0;net7.0 |
+| 2.4.2           | net8.0                             |
+| 2.5.1           | net10.0                            |
 
 For more info on .Net versions support please see [.NET and .NET Core Support Policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
 
 
 ### Deprecated and Unlisted package versions
 
-Versions listed in table below are deprecated, not listed on NuGet and not recommended for use.
+Versions listed in table below are deprecated, unlisted from NuGet and are not recommended to use.
 
 | Package version(s)                       | .Net version(s) target             |
 |------------------------------------------|------------------------------------|
 | 1.0.0, 1.0.1, 1.0.2, 1.1.0, 1.2.0, 1.3.0 | netstandard2.0                     |
 | 2.0.0, 2.1.0, 2.2.0, 2.3.0               | netcoreapp3.1;net5.0;net6.0;net7.0 |
-| 2.4.0                                    | net8.0                             |
+| 2.4.0, 2.4.1                             | net8.0                             |
+| 2.5.0                                    | net10.0                            |
 
 
 ## Document infrastructure

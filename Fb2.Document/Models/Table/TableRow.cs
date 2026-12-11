@@ -9,7 +9,10 @@ public class TableRow : Fb2Container
 {
     private static readonly ImmutableHashSet<string> allowedAttributes = [AttributeNames.Align];
 
-    private static readonly ImmutableHashSet<string> allowedElements = [ElementNames.TableHeader, ElementNames.TableCell];
+    private static readonly ImmutableHashSet<string> allowedElements = [
+        ElementNames.TableHeader,
+        ElementNames.TableCell
+    ];
 
     public override string Name => ElementNames.TableRow;
 
@@ -19,5 +22,7 @@ public class TableRow : Fb2Container
 
     public override ImmutableHashSet<string> AllowedElements => allowedElements;
 
-    public sealed override string ToString() => string.Join(Whitespace, Content.Select(cell => $"{cell}{Whitespace}|"));
+    public sealed override string ToString() => HasContent ?
+        string.Join(Whitespace, Content.Select(cell => $"{cell}{Whitespace}|")) :
+        string.Empty;
 }

@@ -6,7 +6,10 @@ namespace Fb2.Document.Models;
 
 public class TextStyle : TextContainerBase
 {
-    private static readonly ImmutableHashSet<string> allowedAttributes = [AttributeNames.Name, AttributeNames.Language];
+    private static readonly ImmutableHashSet<string> allowedAttributes = [
+        AttributeNames.Name,
+        AttributeNames.Language
+    ];
 
     public override string Name => ElementNames.TextStyle;
 
