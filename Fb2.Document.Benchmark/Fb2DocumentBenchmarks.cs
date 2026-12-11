@@ -46,6 +46,16 @@ public class Fb2DocumentBenchmarks
     }
 
     [Benchmark]
+    public async Task<Fb2Document> LoadDocument_NoMetadata_FromStreamAsync()
+    {
+        var doc = new Fb2Document();
+        await doc.LoadAsync(fb2FileContentStream!, new Fb2StreamLoadingOptions{
+            LoadNamespaceMetadata = false
+        });
+        return doc;
+    }
+
+    [Benchmark]
     public async Task<Fb2Document> LoadDocument_NoUnsafe_NoMetadata_FromStreamAsync()
     {
         var doc = new Fb2Document();

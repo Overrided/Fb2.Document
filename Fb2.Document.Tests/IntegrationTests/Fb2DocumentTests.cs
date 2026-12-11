@@ -253,7 +253,7 @@ public class Fb2DocumentTests
         var firstDocument = new Fb2Document();
         await firstDocument.LoadAsync(sampleFileInfoStream);
 
-        var docXmlString = firstDocument.ToXmlString(new Fb2XmlSerializingOptions(xDeclaration: new XDeclaration("2.0", Encoding.UTF8.HeaderName, null)));
+        var docXmlString = firstDocument.ToXmlString(new Fb2XmlSerializingOptions(XDeclaration: new XDeclaration("2.0", Encoding.UTF8.HeaderName, null)));
         docXmlString.Should().StartWith("<?xml version=\"2.0\" encoding=\"utf-8\"?>");
 
         var docXmlStringNoOptions = firstDocument.ToXmlString();
@@ -344,7 +344,7 @@ public class Fb2DocumentTests
 
         // loading document without unsafe nodes
         var secondDocument = new Fb2Document();
-        await secondDocument.LoadAsync(sampleFileInfoStream, new Fb2StreamLoadingOptions(loadNamespaceMetadata: false));
+        await secondDocument.LoadAsync(sampleFileInfoStream, new Fb2StreamLoadingOptions(LoadNamespaceMetadata: false));
 
         firstDocument.Book!.NodeMetadata.Should().NotBeNull();
         secondDocument.Book!.NodeMetadata.Should().BeNull();
@@ -363,7 +363,7 @@ public class Fb2DocumentTests
         // loading document without unsafe nodes
         var firstDocument = new Fb2Document();
         await firstDocument
-            .LoadAsync(sampleFileInfoStream, new Fb2StreamLoadingOptions(closeInputStream: true));
+            .LoadAsync(sampleFileInfoStream, new Fb2StreamLoadingOptions(CloseInputStream: true));
 
         await sampleFileInfoStream
             .Invoking(async s => await s.WriteAsync(new byte[5] { 4, 2, 0, 6, 9 }))

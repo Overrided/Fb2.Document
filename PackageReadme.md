@@ -10,7 +10,7 @@ Fb2.Document is the easiest way to build reader or editor app for [Fb2](https://
 
 Version `2.4.2` is de-facto backport of `2.5.1` version for `.Net 8.0`.
 
-Latest release of an `Fb2.Document` library brings performance improvements - both in terms of speed and memory usage.
+Latest release of an `Fb2.Document` library brings performance improvements for document loading time and memory usage.
 
 - [Benchmark Results](#benchmark-results)
 - [Other .Net versions](#other-.net-versions)
@@ -21,11 +21,7 @@ For more info please see [Readme](https://github.com/Overrided/Fb2.Document).
 
 Benchmarks where run on latest `.Net` versions - `2.5.0` vs `2.5.1` using included test file for all runs.
 
-Despite having backported package to older versions of `.Net` - I didn't re-run benchmarks for all older versions.
-
-TL; DR - ~20-30% speed improvement and ~40% memory usage reduction.
-
-## YOUR MILEAGE MAY AND WILL VARY
+TL; DR - Up to ~30% speed improvement and ~30% memory usage reduction.
 
 ### Previous Version (2.5.0):
 
@@ -48,15 +44,13 @@ TL; DR - ~20-30% speed improvement and ~40% memory usage reduction.
 
 ## Other .Net versions
 
-Version `2.5.1` was back-ported to previous versions of `.Net`, so it still can be used with older projects.
+Version `2.5.1` is the last version of library to be back-ported - only to `.Net 8.0`. 
 
-This is the last version to support any version of `.Net` lower than `10.0`.
+Going forward, `Fb2.Document` will continue to target only `latest LTS` version of `.Net` **without back-porting**.
 
 Please see backported versions table below:
 
 | Package version | .Net version(s) target             |
 |-----------------|------------------------------------|
-| 1.3.2           | netstandard2.0                     |
-| 2.3.2           | netcoreapp3.1;net5.0;net6.0;net7.0 |
 | 2.4.2           | net8.0                             |
 | 2.5.1           | net10.0                            |
